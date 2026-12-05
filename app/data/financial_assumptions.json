@@ -1,0 +1,38 @@
+﻿{
+    "location": "Bengaluru, Karnataka",
+    "financial_year": "2026-27",
+    "currency": "INR",
+
+    "domestic_tariff": {
+        "category": "LT-1",
+        "energy_charge_inr_per_kwh": 5.80,
+        "fixed_charge_inr_per_kw_month": 150,
+        "electricity_duty_pct": 9.0,
+        "fuel_adjustment_inr_per_kwh": 0.0,
+        "fuel_adjustment_note": "Monthly adjustment; update using the applicable BESCOM order."
+    },
+
+    "solar_assumptions": {
+        "daily_generation_kwh_per_kwp": 4.0,
+        "performance_ratio": 0.80,
+        "self_consumption_ratio": 0.70
+    },
+
+    "export_settlement": {
+        "arrangement": "self_consumption_only",
+        "net_metering_reference_inr_per_kwh": 2.58,
+        "default_export_credit_inr_per_kwh": 0.0,
+        "note": "Use export credit only after confirming the customer's applicable BESCOM agreement and settlement terms."
+    },
+
+    "subsidy": {
+        "scheme": "PM Surya Ghar",
+        "automatic_subsidy": false,
+        "note": "Eligibility, current guidelines, benchmark costs and available assistance must be verified before applying CFA."
+    },
+
+    "metadata": {
+        "source_checked_date": "2026-12-05",
+        "status": "Editable baseline; not a customer quotation."
+    }
+}

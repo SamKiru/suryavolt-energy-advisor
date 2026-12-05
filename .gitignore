@@ -1,0 +1,35 @@
+﻿# Secrets
+.env
+.env.*
+!.env.example
+app/.env
+.streamlit/secrets.toml
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Local development
+.vscode/
+.idea/
+*.log
+
+# Large datasets and analysis outputs
+telemetry/
+outputs/
+*.parquet
+
+# Temporary and backup application files
+app/main_before_*.py
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Local analysis and source datasets
+analysis/
+devices.csv
+catalogue.csv
+data_dictionary.md
